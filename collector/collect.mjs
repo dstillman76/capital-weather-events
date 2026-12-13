@@ -516,8 +516,8 @@ async function collectDestinationDC(cache, today, windowEnd) {
 // one request at a time per site) and take the end of a time range that
 // starts at the listing's start time, only when the page gives one answer.
 const END_TIME_SKIP_SOURCES = /^(?:Destination DC|University athletics|Ticketmaster)$/;
-const END_TIME_MAX_PAGES = 150;
-const END_TIME_BUDGET_MS = 6 * 60e3;
+const END_TIME_MAX_PAGES = 250;
+const END_TIME_BUDGET_MS = 8 * 60e3;
 // Every clock range in a text: "9 a.m.-2:30 p.m.", "9am-4pm", "9-11 a.m.",
 // "10:00 AM – 2:00 PM", "1 to 3 p.m.".
 export function clockRanges(text) {
@@ -551,7 +551,10 @@ async function fillEndTimes(records, cache) {
   const store = cache.__endTimes ||= {};
   for (const [k, v] of Object.entries(store)) if (Date.now() - v.fetched > 3 * 864e5) delete store[k];
   const stated = r => clockRanges(r.description || '').some(x => x.start === r.time);
-  const todo = records.filter(r => r.time && !r.endTime && r.url && !END_TIME_SKIP_SOURCES.test(r.source) && !stated(r));
+  // Likely outdoor listings and the soonest dates first: most indoor ones are
+  // screened out later, so they get whatever page budget is left.
+  const todo = records.filter(r => r.time && !r.endTime && r.url && !END_TIME_SKIP_SOURCES.test(r.source) && !stated(r))
+    .sort((a, b) => (b.outdoorHint ? 1 : 0) - (a.outdoorHint ? 1 : 0) || a.dates[0].localeCompare(b.dates[0]));
   report.candidates = todo.length;
   const sites = new Map(), t0 = Date.now();
   const byHost = new Map();
