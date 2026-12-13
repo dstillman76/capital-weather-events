@@ -508,6 +508,86 @@ async function collectDestinationDC(cache, today, windowEnd) {
   return {report, records};
 }
 
+/* ---------- End times from the event's own page ---------- */
+
+// Many listings give a start time only (FindLocal's copy of Frozen Fest says
+// nothing of 2:30 p.m.; Robinson Nature Center's page says "9 a.m.-2:30 p.m.").
+// For those, open the event's own page (robots.txt and refusals respected,
+// one request at a time per site) and take the end of a time range that
+// starts at the listing's start time, only when the page gives one answer.
+const END_TIME_SKIP_SOURCES = /^(?:Destination DC|University athletics|Ticketmaster)$/;
+const END_TIME_MAX_PAGES = 150;
+const END_TIME_BUDGET_MS = 6 * 60e3;
+// Every clock range in a text: "9 a.m.-2:30 p.m.", "9am-4pm", "9-11 a.m.",
+// "10:00 AM – 2:00 PM", "1 to 3 p.m.".
+export function clockRanges(text) {
+  const out = [];
+  const re = /\b(\d{1,2})(?::([0-5]\d))?\s*([ap])?\.?\s*m?\.?\s*(?:-|–|—|to|until)\s*(\d{1,2})(?::([0-5]\d))?\s*([ap])\.?\s*m\b/gi;
+  const to24 = (h, ap) => (+h % 12) + (/p/i.test(ap) ? 12 : 0);
+  for (const m of String(text).replace(/\b(?:12\s*)?noon\b/gi, '12 pm').matchAll(re)) {
+    const endH = to24(m[4], m[6]);
+    let startAp = m[3];
+    if (!startAp) startAp = to24(m[1], m[6]) <= endH ? m[6] : (/p/i.test(m[6]) ? 'a' : 'p');
+    const start = `${pad(to24(m[1], startAp))}:${m[2] || '00'}`, end = `${pad(endH)}:${m[5] || '00'}`;
+    if (end > start) out.push({start, end});
+  }
+  return out;
+}
+export function endTimeFromPage(html, date, start) {
+  // A schema.org Event for that day and start time is the clearest answer.
+  for (const m of html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    let j; try { j = JSON.parse(m[1]); } catch { continue; }
+    for (const ev of [j, ...(Array.isArray(j) ? j : []), ...(j['@graph'] || [])].flat()) {
+      if (!ev || !/Event/.test(ev['@type'] || '')) continue;
+      const s = String(ev.startDate || ''), e = String(ev.endDate || '');
+      if (s.slice(0, 10) === date && s.slice(11, 16) === start && e.slice(0, 10) === date && e.slice(11, 16) > start) return e.slice(11, 16);
+    }
+  }
+  const ends = new Set(clockRanges(textOf(html)).filter(r => r.start === start).map(r => r.end));
+  return ends.size === 1 ? [...ends][0] : '';
+}
+async function fillEndTimes(records, cache) {
+  const report = {source: 'End times from event pages', kind: 'enrich', status: 'ok', candidates: 0, opened: 0, filled: 0, cachedHits: 0, refused: 0, robotsSkipped: 0, errors: 0, note: ''};
+  const store = cache.__endTimes ||= {};
+  for (const [k, v] of Object.entries(store)) if (Date.now() - v.fetched > 3 * 864e5) delete store[k];
+  const stated = r => clockRanges(r.description || '').some(x => x.start === r.time);
+  const todo = records.filter(r => r.time && !r.endTime && r.url && !END_TIME_SKIP_SOURCES.test(r.source) && !stated(r));
+  report.candidates = todo.length;
+  const sites = new Map(), t0 = Date.now();
+  const byHost = new Map();
+  for (const r of todo) {
+    let u; try { u = new URL(r.url); } catch { continue; }
+    if (!/^https?:$/.test(u.protocol)) continue;
+    // A homepage link describes the organizer, not this event.
+    if (u.pathname.replace(/\/+$/, '') === '' && !u.search) continue;
+    if (!byHost.has(u.host)) byHost.set(u.host, []);
+    byHost.get(u.host).push(r);
+  }
+  let opened = 0;
+  await Promise.all([...byHost].map(async ([host, recs]) => {
+    for (const r of recs) {
+      const key = r.url + '|' + r.dates[0] + '|' + r.time;
+      if (store[key]) { report.cachedHits++; if (store[key].end) { r.endTime = store[key].end; r.endTimeFrom = 'event page'; report.filled++; } continue; }
+      if (opened >= END_TIME_MAX_PAGES || Date.now() - t0 > END_TIME_BUDGET_MS || overBudget()) return;
+      try {
+        if (!sites.has(host)) { const site = new Site(host); await site.init(); sites.set(host, site); }
+        opened++;
+        const html = await sites.get(host).get(r.url, {timeout: 20000});
+        report.opened++;
+        const end = endTimeFromPage(html, r.dates[0], r.time);
+        store[key] = {fetched: Date.now(), end};
+        if (end) { r.endTime = end; r.endTimeFrom = 'event page'; report.filled++; }
+      } catch (e) {
+        if (e.robots) { report.robotsSkipped++; store[key] = {fetched: Date.now(), end: ''}; }
+        else if (e.refused) { report.refused++; store[key] = {fetched: Date.now(), end: ''}; return; }   // a refusing site is not asked again this run
+        else report.errors++;
+      }
+    }
+  }));
+  report.note = `${report.filled} end times found for ${report.candidates} listings with a start only`;
+  return report;
+}
+
 /* ---------- Montgomery Parks ---------- */
 
 // Montgomery Parks' calendar feed (admin-ajax.php) is disallowed by its
@@ -1218,7 +1298,11 @@ async function main() {
   try { excludeTitles = JSON.parse(await readFile(new URL('../exclude.json', DATA_DIR), 'utf8')).titles || []; } catch { /* none */ }
   const excludeKey = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const excluded = new Set(excludeTitles.map(excludeKey));
-  const events = results.flatMap(r => r.records).filter(e => !excluded.has(excludeKey(e.title))).sort((a, b) => a.dates[0].localeCompare(b.dates[0]) || a.title.localeCompare(b.title));
+  const kept = results.flatMap(r => r.records).filter(e => !excluded.has(excludeKey(e.title)));
+  // End times the listings leave out, from the events' own pages.
+  const endReport = await fillEndTimes(kept, cache).catch(e => ({source: 'End times from event pages', status: 'failed', note: e.message}));
+  results.push({report: endReport, records: []});
+  const events = kept.sort((a, b) => a.dates[0].localeCompare(b.dates[0]) || a.title.localeCompare(b.title));
   const out = {
     schemaVersion: 1,
     generatedAt: new Date().toISOString(),
