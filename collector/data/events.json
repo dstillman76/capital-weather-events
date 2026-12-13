@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T03:20:28.323Z",
+ "generatedAt": "2026-12-13T03:22:42.629Z",
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-20"
@@ -67,7 +67,7 @@
    "kind": "simpleview",
    "status": "ok",
    "sitemapEvents": 64,
-   "opened": 4,
+   "opened": 0,
    "cached": 43,
    "refused": 0,
    "errors": 0,
@@ -180,7 +180,7 @@
    "kind": "sitemap",
    "status": "ok",
    "sitemapEvents": 663,
-   "opened": 59,
+   "opened": 0,
    "cached": 659,
    "refused": 0,
    "errors": 0,
@@ -188,6 +188,19 @@
    "inWindow": 272,
    "pending": 0,
    "note": ""
+  },
+  {
+   "source": "End times from event pages",
+   "kind": "enrich",
+   "status": "ok",
+   "candidates": 696,
+   "opened": 157,
+   "filled": 80,
+   "cachedHits": 1,
+   "refused": 5,
+   "robotsSkipped": 7,
+   "errors": 5,
+   "note": "80 end times found for 696 listings with a start only"
   }
  ],
  "count": 2022,
@@ -1317,7 +1330,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "19:30",
    "venue": "Dupont Underground",
    "address": "19 Dupont Circle NW, Washington, DC 20036",
    "city": "Washington",
@@ -1331,7 +1344,8 @@
    "admission": "Cost: $6.49 General Admission $11.64 General Admission + Donation (includes fees)",
    "venueType": "Music Venue",
    "flCategory": "comedy",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Fairfax",
@@ -2130,7 +2144,7 @@
    ],
    "dateKind": "single",
    "time": "17:00",
-   "endTime": "",
+   "endTime": "19:30",
    "venue": "Fairfax County Park Authority Events",
    "address": "12055 Government Center Parkway, Fairfax, VA 22035",
    "city": "Fairfax",
@@ -2144,7 +2158,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -2508,7 +2523,7 @@
    ],
    "dateKind": "single",
    "time": "13:00",
-   "endTime": "",
+   "endTime": "14:00",
    "venue": "Potomac Point Winery",
    "address": "275 Decatur Rd, Stafford, VA 22554",
    "city": "Stafford",
@@ -2522,7 +2537,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "food_drink",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -2714,7 +2730,7 @@
    ],
    "dateKind": "single",
    "time": "21:00",
-   "endTime": "",
+   "endTime": "23:59",
    "venue": "Hank Dietle’s Tavern",
    "address": "11010 Rockville Pike, Rockville, MD 20852",
    "city": "Rockville",
@@ -2728,7 +2744,8 @@
    "admission": "9pm • $20 • Tickets on Eventbrite",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -3467,7 +3484,7 @@
    ],
    "dateKind": "single",
    "time": "08:00",
-   "endTime": "",
+   "endTime": "18:00",
    "venue": "Show Place Arena",
    "address": "14900 Pennsylvania Ave, Upper Marlboro, MD 20772",
    "city": "Upper Marlboro",
@@ -3481,7 +3498,8 @@
    "admission": "FREE",
    "venueType": "Arena & Stadium",
    "flCategory": "sports",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Destination DC",
@@ -4236,7 +4254,7 @@
    ],
    "dateKind": "single",
    "time": "10:00",
-   "endTime": "",
+   "endTime": "12:00",
    "venue": "Red Rock Regional Overlook Regional Park",
    "address": "43098 Edwards Ferry Rd NE, Leesburg, VA",
    "city": "Leesburg",
@@ -4250,7 +4268,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Loudoun",
@@ -4459,7 +4478,7 @@
    ],
    "dateKind": "single",
    "time": "09:00",
-   "endTime": "",
+   "endTime": "13:00",
    "venue": "Casey Trees",
    "address": "3030 12th St NE, Washington, DC 20017",
    "city": "Washington",
@@ -4473,7 +4492,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -5573,7 +5593,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "22:00",
    "venue": "Takoma Station Tavern",
    "address": "6914 4th Street Northwest, Washington, DC 20012",
    "city": "Washington",
@@ -5587,7 +5607,8 @@
    "admission": "$20",
    "venueType": "Bar",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -6480,7 +6501,7 @@
    ],
    "dateKind": "single",
    "time": "13:30",
-   "endTime": "",
+   "endTime": "16:30",
    "venue": "DC Public Library - Tenley-Friendship Neighborhood Library",
    "address": "4450 Wisconsin Ave NW, Washington, DC 20016",
    "city": "Washington",
@@ -6494,7 +6515,8 @@
    "admission": "",
    "venueType": "Library",
    "flCategory": "market",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Montgomery",
@@ -6568,7 +6590,7 @@
    ],
    "dateKind": "single",
    "time": "09:00",
-   "endTime": "",
+   "endTime": "14:30",
    "venue": "Robinson Nature Center",
    "address": "6692 Cedar Ln, Columbia, MD 21044",
    "city": "Columbia",
@@ -6582,7 +6604,8 @@
    "admission": "$7.00",
    "venueType": "",
    "flCategory": "festival",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "George Washington University",
@@ -8986,7 +9009,7 @@
    ],
    "dateKind": "single",
    "time": "10:00",
-   "endTime": "",
+   "endTime": "13:00",
    "venue": "Casey Trees",
    "address": "3030 12th St NE, Washington, DC 20017",
    "city": "Washington",
@@ -9000,7 +9023,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -10057,7 +10081,7 @@
    ],
    "dateKind": "single",
    "time": "17:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "Old Bust Head Brewing Company",
    "address": "7134 Farm Station Road, Warrenton, VA 20187",
    "city": "Warrenton",
@@ -10071,7 +10095,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Loudoun",
@@ -10425,7 +10450,7 @@
    ],
    "dateKind": "single",
    "time": "14:30",
-   "endTime": "",
+   "endTime": "18:00",
    "venue": "Right Proper Brewing Company",
    "address": "920 Girard Street NE, Washington, DC 20017",
    "city": "Washington",
@@ -10439,7 +10464,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "nightlife",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Annapolis",
@@ -10685,7 +10711,7 @@
    ],
    "dateKind": "single",
    "time": "20:00",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Dupont Underground",
    "address": "19 Dupont Circle NW, Washington, DC 20036",
    "city": "Washington",
@@ -10699,7 +10725,8 @@
    "admission": "Cost: $19.36 General Admission (includes fees)",
    "venueType": "Music Venue",
    "flCategory": "comedy",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "University of Maryland",
@@ -10741,7 +10768,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "23:00",
    "venue": "Sonoma's",
    "address": "7284 Cradlerock Way, Columbia, MD 21045",
    "city": "Columbia",
@@ -10755,7 +10782,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Destination DC",
@@ -11014,7 +11042,7 @@
    ],
    "dateKind": "single",
    "time": "17:00",
-   "endTime": "",
+   "endTime": "19:30",
    "venue": "Hank Dietle’s Tavern",
    "address": "11010 Rockville Pike, Rockville, MD 20852",
    "city": "Rockville",
@@ -11028,7 +11056,8 @@
    "admission": "5pm • No Cover • $10-$20",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -12771,7 +12800,7 @@
    ],
    "dateKind": "single",
    "time": "11:30",
-   "endTime": "",
+   "endTime": "13:30",
    "venue": "Mason Neck State Park",
    "address": "7301 High Point Rd, Lorton, VA 22079",
    "city": "Lorton",
@@ -12785,7 +12814,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -13831,7 +13861,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "21:30",
    "venue": "The Auld Shebeen",
    "address": "3971 Chain Bridge Road, Fairfax, VA 22030",
    "city": "Fairfax",
@@ -13845,7 +13875,8 @@
    "admission": "",
    "venueType": "Bar",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -14387,7 +14418,7 @@
    ],
    "dateKind": "single",
    "time": "20:00",
-   "endTime": "",
+   "endTime": "22:30",
    "venue": "Joe's Movement Emporium",
    "address": "3309 Bunker Hill Road, Mount Rainier, MD 20712",
    "city": "Mount Rainier",
@@ -14401,7 +14432,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "theater",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -16261,7 +16293,7 @@
    ],
    "dateKind": "single",
    "time": "20:00",
-   "endTime": "",
+   "endTime": "23:00",
    "venue": "Mr. Henry's Restaurant",
    "address": "601 Pennsylvania Avenue Southeast, Washington, DC 20003",
    "city": "Washington",
@@ -16275,7 +16307,8 @@
    "admission": "$25",
    "venueType": "Restaurant",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -17256,7 +17289,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Miracle Theatre",
    "address": "535 8th Street Southeast, Washington, DC 20003",
    "city": "Washington",
@@ -17270,7 +17303,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "film",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -17290,7 +17324,7 @@
    ],
    "dateKind": "single",
    "time": "12:00",
-   "endTime": "",
+   "endTime": "17:00",
    "venue": "Metrobar",
    "address": "640 Rhode Island Ave NE, Washington, DC 20002",
    "city": "Washington",
@@ -17304,7 +17338,8 @@
    "admission": "",
    "venueType": "Bar",
    "flCategory": "food_drink",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Howard University",
@@ -17433,7 +17468,7 @@
    ],
    "dateKind": "single",
    "time": "18:15",
-   "endTime": "",
+   "endTime": "21:15",
    "venue": "Cabin John Ice Rink",
    "address": "10610 Westlake Drive, Rockville, MD 20852",
    "city": "Rockville",
@@ -17447,7 +17482,8 @@
    "admission": "Free",
    "venueType": "Arena & Stadium",
    "flCategory": "dance",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Howard County",
@@ -17741,7 +17777,7 @@
    ],
    "dateKind": "single",
    "time": "09:00",
-   "endTime": "",
+   "endTime": "12:00",
    "venue": "Kinder Farm Park",
    "address": "1001 Kinder Farm Park Rd, Millersville, MD 21108",
    "city": "Millersville",
@@ -17755,7 +17791,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "community",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Montgomery",
@@ -17917,7 +17954,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "15:30",
    "venue": "The Writer's Center",
    "address": "4508 Walsh St, Bethesda, MD 20815",
    "city": "Bethesda",
@@ -17931,7 +17968,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "literary",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -18118,7 +18156,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "16:00",
    "venue": "Hank Dietle’s Tavern",
    "address": "11010 Rockville Pike, Rockville, MD 20852",
    "city": "Rockville",
@@ -18132,7 +18170,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -18789,7 +18828,7 @@
    ],
    "dateKind": "single",
    "time": "11:30",
-   "endTime": "",
+   "endTime": "13:15",
    "venue": "O'Sullivan's Irish Pub",
    "address": "3207 Washington Blvd, Arlington, VA 22201",
    "city": "Arlington",
@@ -18803,7 +18842,8 @@
    "admission": "0",
    "venueType": "Bar",
    "flCategory": "sports",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Experience Prince George’s",
@@ -19022,7 +19062,7 @@
    ],
    "dateKind": "single",
    "time": "17:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "Daniel O'Connell's Irish Restaurant & Bar",
    "address": "112 King Street, Alexandria, VA 22314",
    "city": "Alexandria",
@@ -19036,7 +19076,8 @@
    "admission": "",
    "venueType": "Restaurant",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Montgomery",
@@ -19623,7 +19664,7 @@
    ],
    "dateKind": "single",
    "time": "12:00",
-   "endTime": "",
+   "endTime": "14:00",
    "venue": "Edlavitch DCJCC",
    "address": "1529 16th St NW, Washington, DC 20036",
    "city": "Washington",
@@ -19637,7 +19678,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "community",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -19657,7 +19699,7 @@
    ],
    "dateKind": "single",
    "time": "11:00",
-   "endTime": "",
+   "endTime": "14:00",
    "venue": "Edlavitch DCJCC",
    "address": "1529 16th St NW, Washington, DC 20036",
    "city": "Washington",
@@ -19671,7 +19713,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "community",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -19923,7 +19966,7 @@
    ],
    "dateKind": "single",
    "time": "13:00",
-   "endTime": "",
+   "endTime": "16:00",
    "venue": "Daniel O'Connell's Irish Restaurant & Bar",
    "address": "112 King Street, Alexandria, VA 22314",
    "city": "Alexandria",
@@ -19937,7 +19980,8 @@
    "admission": "",
    "venueType": "Restaurant",
    "flCategory": "sports",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -20118,7 +20162,7 @@
    ],
    "dateKind": "single",
    "time": "16:30",
-   "endTime": "",
+   "endTime": "18:30",
    "venue": "The Writer's Center",
    "address": "4508 Walsh St, Bethesda, MD 20815",
    "city": "Bethesda",
@@ -20132,7 +20176,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "literary",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Destination DC",
@@ -20269,7 +20314,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "15:00",
    "venue": "The Writer's Center",
    "address": "4508 Walsh St, Bethesda, MD 20815",
    "city": "Bethesda",
@@ -20283,7 +20328,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "literary",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "George Washington University",
@@ -20555,7 +20601,7 @@
    ],
    "dateKind": "single",
    "time": "09:00",
-   "endTime": "",
+   "endTime": "14:30",
    "venue": "Robinson Nature Center",
    "address": "6692 Cedar Ln, Columbia, MD 21044",
    "city": "Columbia",
@@ -20569,7 +20615,8 @@
    "admission": "$7.00",
    "venueType": "",
    "flCategory": "festival",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -20914,7 +20961,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "16:00",
    "venue": "Old Bust Head Brewing Company",
    "address": "7134 Farm Station Road, Warrenton, VA 20187",
    "city": "Warrenton",
@@ -20928,7 +20975,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "workshop",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -21026,7 +21074,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "16:00",
    "venue": "Linganore Winecellars",
    "address": "13601 Glissans Mill Rd, Mt Airy, MD 21771",
    "city": "Mt Airy",
@@ -21040,7 +21088,8 @@
    "admission": "$30",
    "venueType": "Brewery & Winery",
    "flCategory": "food_drink",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -21568,7 +21617,7 @@
    ],
    "dateKind": "single",
    "time": "11:00",
-   "endTime": "",
+   "endTime": "12:00",
    "venue": "Right Proper Brewing Company",
    "address": "920 Girard Street NE, Washington, DC 20017",
    "city": "Washington",
@@ -21582,7 +21631,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "family",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -21830,7 +21880,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "20:30",
    "venue": "Clare and Don's Beach Shack",
    "address": "130 North Washington Street, Falls Church, VA 22046",
    "city": "Falls Church",
@@ -21844,7 +21894,8 @@
    "admission": "$15.0",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Loudoun",
@@ -21908,7 +21959,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "17:00",
    "venue": "Manor Hill Brewing",
    "address": "4411 Manor Lane, Ellicott City, MD 21042",
    "city": "Ellicott City",
@@ -21922,7 +21973,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Loudoun",
@@ -22847,7 +22899,7 @@
    ],
    "dateKind": "single",
    "time": "10:00",
-   "endTime": "",
+   "endTime": "11:30",
    "venue": "Stone Tower Winery",
    "address": "19925 Hogback Mountain Rd, Leesburg, VA 20175",
    "city": "Leesburg",
@@ -22861,7 +22913,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "family",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -22971,7 +23024,7 @@
    ],
    "dateKind": "single",
    "time": "12:30",
-   "endTime": "",
+   "endTime": "14:30",
    "venue": "Right Proper Brewing Company",
    "address": "920 Girard Street NE, Washington, DC 20017",
    "city": "Washington",
@@ -22985,7 +23038,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "nightlife",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Frederick",
@@ -23085,7 +23139,7 @@
    ],
    "dateKind": "single",
    "time": "13:00",
-   "endTime": "",
+   "endTime": "16:30",
    "venue": "Twain's Tavern",
    "address": "8359 Baltimore Annapolis Boulevard, Pasadena, MD 21122",
    "city": "Pasadena",
@@ -23099,7 +23153,8 @@
    "admission": "",
    "venueType": "Bar",
    "flCategory": "sports",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Annapolis",
@@ -23984,7 +24039,7 @@
    ],
    "dateKind": "single",
    "time": "13:00",
-   "endTime": "",
+   "endTime": "16:30",
    "venue": "Northwest Stadium",
    "address": "1600 FedEx Way, Landover, MD 20785",
    "city": "Landover",
@@ -23998,7 +24053,8 @@
    "admission": "",
    "venueType": "Arena & Stadium",
    "flCategory": "sports",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Experience Prince George’s",
@@ -24396,7 +24452,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Hank Dietle’s Tavern",
    "address": "11010 Rockville Pike, Rockville, MD 20852",
    "city": "Rockville",
@@ -24410,7 +24466,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -24982,7 +25039,7 @@
    ],
    "dateKind": "single",
    "time": "13:00",
-   "endTime": "",
+   "endTime": "16:00",
    "venue": "DC Public Library - Woodridge Neighborhood Library",
    "address": "1801 Hamlin St NE, Washington, DC 20018",
    "city": "Washington",
@@ -24996,7 +25053,8 @@
    "admission": "",
    "venueType": "Library",
    "flCategory": "festival",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -25421,7 +25479,7 @@
    ],
    "dateKind": "single",
    "time": "08:00",
-   "endTime": "",
+   "endTime": "16:00",
    "venue": "Brunswick 50+ Community Center",
    "address": "12 East A Street, Brunswick, MD, 21716",
    "city": "Brunswick",
@@ -25435,7 +25493,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "fitness",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -25612,7 +25671,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "15:00",
    "venue": "Bread for the City",
    "address": "1525 7th St NW, Washington, DC 20001",
    "city": "Washington",
@@ -25626,7 +25685,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "workshop",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Montgomery",
@@ -26312,7 +26372,7 @@
    ],
    "dateKind": "single",
    "time": "19:30",
-   "endTime": "",
+   "endTime": "21:30",
    "venue": "Capital One Arena",
    "address": "601 F Street NW, Washington, DC 20004",
    "city": "Washington",
@@ -26326,7 +26386,8 @@
    "admission": "",
    "venueType": "Arena & Stadium",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -27028,7 +27089,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Red Bear Brewing",
    "address": "1140 3rd St NE, Washington, DC 20002",
    "city": "Washington",
@@ -27042,7 +27103,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "nightlife",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -27659,7 +27721,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "23:00",
    "venue": "Hank Dietle’s Tavern",
    "address": "11010 Rockville Pike, Rockville, MD 20852",
    "city": "Rockville",
@@ -27673,7 +27735,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -27929,7 +27992,7 @@
    ],
    "dateKind": "single",
    "time": "11:00",
-   "endTime": "",
+   "endTime": "13:00",
    "venue": "DC Public Library - Georgetown Neighborhood Library",
    "address": "3260 R St NW, Washington, DC 20007",
    "city": "Washington",
@@ -27943,7 +28006,8 @@
    "admission": "",
    "venueType": "Library",
    "flCategory": "workshop",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -27964,7 +28028,7 @@
    ],
    "dateKind": "single",
    "time": "10:15",
-   "endTime": "",
+   "endTime": "13:30",
    "venue": "Chesapeake Arts Center",
    "address": "194 Hammonds Lane, Brooklyn Park, MD 21225",
    "city": "Brooklyn Park",
@@ -27978,7 +28042,8 @@
    "admission": "$11.50",
    "venueType": "Performing Arts Center",
    "flCategory": "theater",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Montgomery Parks",
@@ -28144,7 +28209,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "Old Bust Head Brewing Company",
    "address": "7134 Farm Station Road, Warrenton, VA 20187",
    "city": "Warrenton",
@@ -28158,7 +28223,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "nightlife",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -28849,7 +28915,7 @@
    ],
    "dateKind": "single",
    "time": "11:00",
-   "endTime": "",
+   "endTime": "11:45",
    "venue": "Historic London Town and Gardens",
    "address": "839 Londontown Rd, Edgewater, MD 21037",
    "city": "Edgewater",
@@ -28863,7 +28929,8 @@
    "admission": "$7 - $13",
    "venueType": "Museum",
    "flCategory": "art",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -28882,7 +28949,7 @@
    ],
    "dateKind": "single",
    "time": "17:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "United States Botanic Garden",
    "address": "100 Maryland Avenue SW, Washington, DC 20001",
    "city": "Washington",
@@ -28896,7 +28963,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Frederick",
@@ -28995,7 +29063,7 @@
    ],
    "dateKind": "single",
    "time": "18:30",
-   "endTime": "",
+   "endTime": "20:30",
    "venue": "Sixth & I Historic Synagogue",
    "address": "600 I St NW, Washington, DC 20001",
    "city": "Washington",
@@ -29009,7 +29077,8 @@
    "admission": "",
    "venueType": "Place of Worship",
    "flCategory": "workshop",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -30453,7 +30522,7 @@
    ],
    "dateKind": "single",
    "time": "13:30",
-   "endTime": "",
+   "endTime": "14:15",
    "venue": "Joe's Movement Emporium",
    "address": "3309 Bunker Hill Road, Mount Rainier, MD 20712",
    "city": "Mount Rainier",
@@ -30467,7 +30536,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "workshop",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Loudoun",
@@ -30543,7 +30613,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "20:40",
    "venue": "Miracle Theatre",
    "address": "535 8th Street Southeast, Washington, DC 20003",
    "city": "Washington",
@@ -30557,7 +30627,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "film",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -32295,7 +32366,7 @@
    ],
    "dateKind": "single",
    "time": "19:30",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Joe's Movement Emporium",
    "address": "3309 Bunker Hill Road, Mount Rainier, MD 20712",
    "city": "Mount Rainier",
@@ -32309,7 +32380,8 @@
    "admission": "",
    "venueType": "Community Center",
    "flCategory": "workshop",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -32329,7 +32401,7 @@
    ],
    "dateKind": "single",
    "time": "18:30",
-   "endTime": "",
+   "endTime": "20:30",
    "venue": "Other Half Brewing (DC)",
    "address": "1401 Okie St NE, Washington, DC 20002",
    "city": "Washington",
@@ -32343,7 +32415,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "nightlife",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Destination DC",
@@ -32421,7 +32494,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "22:00",
    "venue": "Morsberger's Tavern",
    "address": "713 Frederick Rd, Catonsville, MD 21228",
    "city": "Catonsville",
@@ -32435,7 +32508,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "comedy",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -33272,7 +33346,7 @@
    ],
    "dateKind": "single",
    "time": "11:00",
-   "endTime": "",
+   "endTime": "11:45",
    "venue": "Historic London Town and Gardens",
    "address": "839 Londontown Rd, Edgewater, MD 21037",
    "city": "Edgewater",
@@ -33286,7 +33360,8 @@
    "admission": "$7 - $13",
    "venueType": "Museum",
    "flCategory": "art",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -34520,7 +34595,7 @@
    ],
    "dateKind": "single",
    "time": "18:30",
-   "endTime": "",
+   "endTime": "21:30",
    "venue": "Movement Rockville",
    "address": "725 Rockville Pike, Rockville, MD 20852",
    "city": "Rockville",
@@ -34534,7 +34609,8 @@
    "admission": "",
    "venueType": "Other",
    "flCategory": "fitness",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -34794,7 +34870,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "Starr Hill Biergarten",
    "address": "1805 Capital One Drive, Tysons, VA 22102",
    "city": "Tysons",
@@ -34808,7 +34884,8 @@
    "admission": "Free",
    "venueType": "Brewery & Winery",
    "flCategory": "nightlife",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -35852,7 +35929,7 @@
    ],
    "dateKind": "single",
    "time": "20:00",
-   "endTime": "",
+   "endTime": "23:00",
    "venue": "Mr. Henry's Restaurant",
    "address": "601 Pennsylvania Avenue Southeast, Washington, DC 20003",
    "city": "Washington",
@@ -35866,7 +35943,8 @@
    "admission": "$20",
    "venueType": "Restaurant",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -37412,7 +37490,7 @@
    ],
    "dateKind": "single",
    "time": "11:00",
-   "endTime": "",
+   "endTime": "11:45",
    "venue": "Historic London Town and Gardens",
    "address": "839 Londontown Rd, Edgewater, MD 21037",
    "city": "Edgewater",
@@ -37426,7 +37504,8 @@
    "admission": "$7 - $13",
    "venueType": "Museum",
    "flCategory": "art",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -37533,7 +37612,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "Old Bust Head Brewing Company",
    "address": "7134 Farm Station Road, Warrenton, VA 20187",
    "city": "Warrenton",
@@ -37547,7 +37626,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Fairfax",
@@ -39646,7 +39726,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "22:00",
    "venue": "Takoma Station Tavern",
    "address": "6914 4th Street Northwest, Washington, DC 20012",
    "city": "Washington",
@@ -39660,7 +39740,8 @@
    "admission": "",
    "venueType": "Bar",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -40452,7 +40533,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "20:00",
    "venue": "Sonoma's",
    "address": "7284 Cradlerock Way, Columbia, MD 21045",
    "city": "Columbia",
@@ -40466,7 +40547,8 @@
    "admission": "",
    "venueType": "Music Venue",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -41204,7 +41286,7 @@
    ],
    "dateKind": "single",
    "time": "17:30",
-   "endTime": "",
+   "endTime": "19:30",
    "venue": "Roger Carter Community Center",
    "address": "3000 Milltowne Dr, Ellicott City, MD 21043",
    "city": "Ellicott City",
@@ -41218,7 +41300,8 @@
    "admission": "$7.00",
    "venueType": "Community Center",
    "flCategory": "family",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "George Washington University",
@@ -41294,7 +41377,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "23:00",
    "venue": "Takoma Station Tavern",
    "address": "6914 4th Street Northwest, Washington, DC 20012",
    "city": "Washington",
@@ -41308,7 +41391,8 @@
    "admission": "",
    "venueType": "Bar",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Montgomery",
@@ -43064,7 +43148,7 @@
    ],
    "dateKind": "single",
    "time": "10:00",
-   "endTime": "",
+   "endTime": "12:30",
    "venue": "Casey Trees",
    "address": "3030 12th St NE, Washington, DC 20017",
    "city": "Washington",
@@ -43078,7 +43162,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "parks",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -43298,7 +43383,7 @@
    ],
    "dateKind": "single",
    "time": "20:00",
-   "endTime": "",
+   "endTime": "23:00",
    "venue": "Mr. Henry's Restaurant",
    "address": "601 Pennsylvania Avenue Southeast, Washington, DC 20003",
    "city": "Washington",
@@ -43312,7 +43397,8 @@
    "admission": "$20",
    "venueType": "Restaurant",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Destination DC",
@@ -43906,7 +43992,7 @@
    ],
    "dateKind": "single",
    "time": "18:00",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Harriet Tubman Cultural Center",
    "address": "8045 Harriet Tubman Ln, Columbia, MD 21044",
    "city": "Columbia",
@@ -43920,7 +44006,8 @@
    "admission": "$5.00",
    "venueType": "Community Center",
    "flCategory": "community",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Loudoun",
@@ -44025,7 +44112,7 @@
    ],
    "dateKind": "single",
    "time": "10:00",
-   "endTime": "",
+   "endTime": "12:00",
    "venue": "Anacostia Watershed Society",
    "address": "4302 Baltimore Ave, Bladensburg, MD 20710",
    "city": "Bladensburg",
@@ -44039,7 +44126,8 @@
    "admission": "",
    "venueType": "Park & Outdoors",
    "flCategory": "community",
-   "outdoorHint": "a Park & Outdoors venue"
+   "outdoorHint": "a Park & Outdoors venue",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -46401,7 +46489,7 @@
    ],
    "dateKind": "single",
    "time": "17:00",
-   "endTime": "",
+   "endTime": "19:00",
    "venue": "Atlas Performing Arts Center",
    "address": "1333 H Street Northeast, Washington, DC 20002",
    "city": "Washington",
@@ -46415,7 +46503,8 @@
    "admission": "",
    "venueType": "Performing Arts Center",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -47425,7 +47514,7 @@
    ],
    "dateKind": "single",
    "time": "19:00",
-   "endTime": "",
+   "endTime": "21:00",
    "venue": "Dance Place",
    "address": "3225 8th St NE, Washington, DC 20017",
    "city": "Washington",
@@ -47439,7 +47528,8 @@
    "admission": "",
    "venueType": "Performing Arts Center",
    "flCategory": "theater",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -49240,7 +49330,7 @@
    ],
    "dateKind": "single",
    "time": "13:30",
-   "endTime": "",
+   "endTime": "16:30",
    "venue": "DC Public Library - Tenley-Friendship Neighborhood Library",
    "address": "4450 Wisconsin Ave NW, Washington, DC 20016",
    "city": "Washington",
@@ -49254,7 +49344,8 @@
    "admission": "",
    "venueType": "Library",
    "flCategory": "market",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "Visit Montgomery",
@@ -55618,7 +55709,7 @@
    ],
    "dateKind": "single",
    "time": "13:00",
-   "endTime": "",
+   "endTime": "16:30",
    "venue": "Northwest Stadium",
    "address": "1600 FedEx Way, Landover, MD 20785",
    "city": "Landover",
@@ -55632,7 +55723,8 @@
    "admission": "",
    "venueType": "Arena & Stadium",
    "flCategory": "sports",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -56750,7 +56842,7 @@
    ],
    "dateKind": "single",
    "time": "14:00",
-   "endTime": "",
+   "endTime": "17:00",
    "venue": "Manor Hill Brewing",
    "address": "4411 Manor Lane, Ellicott City, MD 21042",
    "city": "Ellicott City",
@@ -56764,7 +56856,8 @@
    "admission": "",
    "venueType": "Brewery & Winery",
    "flCategory": "music",
-   "outdoorHint": ""
+   "outdoorHint": "",
+   "endTimeFrom": "event page"
   },
   {
    "source": "FindLocal",
@@ -58797,7 +58890,7 @@
   }
  ],
  "screened": {
-  "generatedAt": "2026-12-13T03:20:50.320Z",
+  "generatedAt": "2026-12-13T03:23:01.592Z",
   "note": "",
   "sources": {
    "Dupont Circle BID": {
@@ -58806,7 +58899,7 @@
     "events": 2,
     "outcome": "",
     "error": "",
-    "ms": 909
+    "ms": 2023
    },
    "Capitol Hill BID": {
     "ok": true,
@@ -58814,7 +58907,7 @@
     "events": 3,
     "outcome": "",
     "error": "",
-    "ms": 848
+    "ms": 1772
    },
    "City of Rockville": {
     "ok": true,
@@ -58822,7 +58915,7 @@
     "events": 0,
     "outcome": "",
     "error": "",
-    "ms": 112
+    "ms": 148
    },
    "Adams Morgan BID": {
     "ok": true,
@@ -58830,7 +58923,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 684
+    "ms": 1676
    },
    "Golden Triangle BID": {
     "ok": true,
@@ -58838,7 +58931,7 @@
     "events": 0,
     "outcome": "The BID lists no calendar; its current program pages give no dated occurrence this week",
     "error": "",
-    "ms": 811
+    "ms": 1485
    },
    "Navy Yard BID": {
     "ok": true,
@@ -58846,7 +58939,7 @@
     "events": 3,
     "outcome": "",
     "error": "",
-    "ms": 510
+    "ms": 409
    },
    "DowntownDC BID": {
     "ok": true,
@@ -58854,7 +58947,7 @@
     "events": 7,
     "outcome": "",
     "error": "",
-    "ms": 1154
+    "ms": 754
    },
    "Falls Church": {
     "ok": true,
@@ -58894,7 +58987,47 @@
     "events": 0,
     "outcome": "",
     "error": "No explicit market season and weekly schedule",
-    "ms": 659
+    "ms": 598
+   },
+   "Mount Vernon Triangle CID": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
+    "error": "",
+    "ms": 362
+   },
+   "Visit Alexandria": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 10,
+    "outcome": "",
+    "error": "",
+    "ms": 693
+   },
+   "Southwest BID": {
+    "ok": true,
+    "status": "COMPLETED — no listings this week",
+    "events": 0,
+    "outcome": "Publisher lists no events in the seven-day window",
+    "error": "",
+    "ms": 398
+   },
+   "Visit Prince William": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 8,
+    "outcome": "",
+    "error": "",
+    "ms": 783
+   },
+   "The Wharf": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
+    "error": "",
+    "ms": 1336
    },
    "DC HSEMA": {
     "ok": true,
@@ -58904,70 +59037,6 @@
     "error": "",
     "ms": null
    },
-   "Mount Vernon Triangle CID": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 2173
-   },
-   "Visit Prince William": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 8,
-    "outcome": "",
-    "error": "",
-    "ms": 610
-   },
-   "Southwest BID": {
-    "ok": true,
-    "status": "COMPLETED — no listings this week",
-    "events": 0,
-    "outcome": "Publisher lists no events in the seven-day window",
-    "error": "",
-    "ms": 221
-   },
-   "Visit Alexandria": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 10,
-    "outcome": "",
-    "error": "",
-    "ms": 733
-   },
-   "The Wharf": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 816
-   },
-   "NPS Rock Creek Park": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 17,
-    "outcome": "",
-    "error": "",
-    "ms": 772
-   },
-   "NPS National Mall": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 27,
-    "outcome": "",
-    "error": "",
-    "ms": 652
-   },
-   "City of Takoma Park": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 681
-   },
    "Ticketmaster": {
     "ok": true,
     "status": "EVENTS FOUND",
@@ -58976,29 +59045,29 @@
     "error": "",
     "ms": null
    },
+   "City of Takoma Park": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
+    "error": "",
+    "ms": 721
+   },
+   "NPS Rock Creek Park": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 17,
+    "outcome": "",
+    "error": "",
+    "ms": 7171
+   },
    "City of Greenbelt": {
     "ok": true,
     "status": "COMPLETED — none qualified this week",
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 474
-   },
-   "M-NCPPC Prince George’s Parks": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "",
-    "error": "",
-    "ms": 335
-   },
-   "National Arboretum (FONA)": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 1,
-    "outcome": "",
-    "error": "",
-    "ms": 1491
+    "ms": 512
    },
    "City of Bowie": {
     "ok": true,
@@ -59006,15 +59075,15 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 578
+    "ms": 459
    },
-   "Bethesda Urban Partnership": {
+   "NPS National Mall": {
     "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
+    "status": "EVENTS FOUND",
+    "events": 27,
     "outcome": "",
     "error": "",
-    "ms": 9425
+    "ms": 477
    },
    "City of Hyattsville": {
     "ok": true,
@@ -59022,7 +59091,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 438
+    "ms": 629
    },
    "Downtown Columbia": {
     "ok": true,
@@ -59030,7 +59099,15 @@
     "events": 0,
     "outcome": "Publisher lists no events in the seven-day window",
     "error": "",
-    "ms": 134
+    "ms": 5450
+   },
+   "M-NCPPC Prince George’s Parks": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "",
+    "error": "",
+    "ms": 302
    },
    "Visit Calvert": {
     "ok": true,
@@ -59038,7 +59115,31 @@
     "events": 2,
     "outcome": "",
     "error": "",
-    "ms": 542
+    "ms": 613
+   },
+   "Visit St. Mary’s": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "",
+    "error": "",
+    "ms": 1008
+   },
+   "National Arboretum (FONA)": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 1,
+    "outcome": "",
+    "error": "",
+    "ms": 208
+   },
+   "Bethesda Urban Partnership": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "",
+    "error": "",
+    "ms": 388
    },
    "NPS DC-area parks": {
     "ok": true,
@@ -59046,15 +59147,7 @@
     "events": 18,
     "outcome": "",
     "error": "",
-    "ms": 411
-   },
-   "Visit St. Mary’s": {
-    "ok": true,
-    "status": "ZERO — coverage incomplete",
-    "events": 0,
-    "outcome": "",
-    "error": "",
-    "ms": 496
+    "ms": 337
    },
    "Town of Vienna": {
     "ok": true,
@@ -59062,7 +59155,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 898
+    "ms": 1510
    },
    "Georgetown BID": {
     "ok": true,
@@ -59070,7 +59163,7 @@
     "events": 0,
     "outcome": "",
     "error": "",
-    "ms": 2369
+    "ms": 2648
    },
    "Town of Occoquan": {
     "ok": true,
@@ -59078,7 +59171,7 @@
     "events": 0,
     "outcome": "Publisher lists no events in the seven-day window",
     "error": "",
-    "ms": 55
+    "ms": 1213
    },
    "Town of Warrenton": {
     "ok": true,
@@ -59086,7 +59179,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 362
+    "ms": 424
    },
    "Visit Stafford": {
     "ok": true,
@@ -59094,7 +59187,7 @@
     "events": 0,
     "outcome": "Publisher no longer runs an event calendar here (its calendar pages and API return 404)",
     "error": "",
-    "ms": 652
+    "ms": 766
    },
    "Visit Fredericksburg": {
     "ok": true,
@@ -59102,7 +59195,7 @@
     "events": 5,
     "outcome": "",
     "error": "",
-    "ms": 7628
+    "ms": 2902
    },
    "NOVA Parks": {
     "ok": true,
@@ -59110,7 +59203,7 @@
     "events": 6,
     "outcome": "",
     "error": "",
-    "ms": 51
+    "ms": 180
    },
    "Fairfax County Park Authority": {
     "ok": true,
@@ -59118,7 +59211,7 @@
     "events": 4,
     "outcome": "",
     "error": "",
-    "ms": 3943
+    "ms": 2281
    },
    "City of Annapolis": {
     "ok": true,
@@ -59126,7 +59219,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 585
+    "ms": 442
    },
    "City of College Park": {
     "ok": true,
@@ -59134,7 +59227,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 523
+    "ms": 966
    },
    "City of Frederick": {
     "ok": true,
@@ -59142,7 +59235,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 783
+    "ms": 840
    },
    "City of Laurel": {
     "ok": true,
@@ -59150,7 +59243,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 310
+    "ms": 699
    },
    "Town of Purcellville": {
     "ok": true,
@@ -59158,7 +59251,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 402
+    "ms": 490
    },
    "National Landing BID": {
     "ok": true,
@@ -59166,7 +59259,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 7369
+    "ms": 8250
    },
    "City of Fairfax": {
     "ok": true,
@@ -59174,7 +59267,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 2385
+    "ms": 2363
    },
    "Mosaic District": {
     "ok": true,
@@ -59182,7 +59275,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 664
+    "ms": 203
    },
    "Union Market District": {
     "ok": true,
@@ -59190,7 +59283,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 1629
+    "ms": 702
    },
    "The Boro Tysons": {
     "ok": false,
@@ -59198,7 +59291,7 @@
     "events": 0,
     "outcome": "Publisher refuses requests from other websites and from the CORS proxy (HTTP 403). Not bypassed.",
     "error": "HTTP 403 (publisher refused)",
-    "ms": 85
+    "ms": 140
    },
    "One Loudoun": {
     "ok": true,
@@ -59206,7 +59299,7 @@
     "events": 0,
     "outcome": "Publisher lists no events in the seven-day window",
     "error": "",
-    "ms": 49
+    "ms": 192
    },
    "George Washington’s Mount Vernon": {
     "ok": true,
@@ -59214,7 +59307,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 841
+    "ms": 1464
    }
   },
   "count": 123,
@@ -62454,6 +62547,108 @@
     "lng": null
    },
    {
+    "t": "shoreline cleanup at fort washington park",
+    "id": "99908448-FAAD-860C-45179979B9F94C3C",
+    "lat": 38.713577,
+    "lng": -77.033837
+   },
+   {
+    "t": "chicken feeding",
+    "id": "422BACA7-DE5E-B667-3CCF56A95F2A5DD0",
+    "lat": 38.801791,
+    "lng": -77.007987
+   },
+   {
+    "t": "filene center backstage tour",
+    "id": "B17458E3-0754-0A51-D96F6D157D128C85",
+    "lat": 38.936429,
+    "lng": -77.264445
+   },
+   {
+    "t": "filene center backstage tour",
+    "id": "4D2DB162-D861-72E2-814B65960CC48A51",
+    "lat": 38.936429,
+    "lng": -77.264445
+   },
+   {
+    "t": "farm tour",
+    "id": "F48EDE4F-ABB1-FD67-BE3CB5AD5C8DFADF",
+    "lat": 38.801791,
+    "lng": -77.007987
+   },
+   {
+    "t": "fort tour",
+    "id": "CB1E8056-E33F-5F52-D1A7F4FB00C46727",
+    "lat": 38.71259,
+    "lng": -77.03312
+   },
+   {
+    "t": "museum's by candlelight 2026",
+    "id": "673737AB-D800-E5D5-52627C99732140F9",
+    "lat": 39.377221,
+    "lng": -77.395606
+   },
+   {
+    "t": "guided tours of riley's lockhouse",
+    "id": "A8F822A3-F711-FBEE-0E39E595AF2C1F5C",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "sit and stitch with a ranger",
+    "id": "34F79D7E-D158-8BC5-D7CE1565710DC571",
+    "lat": 39.000284,
+    "lng": -77.24814
+   },
+   {
+    "t": "victorian holiday dance",
+    "id": "956EEA9F-C48C-EE26-B3423B0F84D72DC9",
+    "lat": 38.711111,
+    "lng": -77.034701
+   },
+   {
+    "t": "bird walk at great falls park",
+    "id": "25675C61-09EB-8A68-D0D7DE78C187294F",
+    "lat": 38.996876,
+    "lng": -77.254821
+   },
+   {
+    "t": "bird walk - guided program",
+    "id": "E220499E-051A-957C-2D9A76239A385323",
+    "lat": 38.996876,
+    "lng": -77.254821
+   },
+   {
+    "t": "silhouettes and haberdashery: a historical fashion program",
+    "id": "353DA0C9-BB51-BE7C-836429C42E39AFA5",
+    "lat": 39.000284,
+    "lng": -77.24814
+   },
+   {
+    "t": "hike with a ranger",
+    "id": "DB6F0D72-E5D9-C8D1-01DAC324A26AF0F6",
+    "lat": 38.988607,
+    "lng": -76.897134
+   },
+   {
+    "t": "bird walk",
+    "id": "7E35CFE1-C35E-E57E-3FAFAC90050967F9",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "filene center backstage tour",
+    "id": "4D29DBF9-0B95-A88B-323BB23D6BBCC65D",
+    "lat": 38.936429,
+    "lng": -77.264445
+   },
+   {
+    "t": "filene center backstage tour",
+    "id": "B17160C3-FF9E-D723-78DE313166F0FA8C",
+    "lat": 38.936429,
+    "lng": -77.264445
+   },
+   {
     "t": "stories in stone: monuments at battleground national cemetery",
     "id": "A7115921-B645-232C-5FDF613CC8CA5248",
     "lat": 38.970754,
@@ -62590,108 +62785,6 @@
     "id": "6458AA04-F457-10C9-B29437DE285E0625",
     "lat": 38.94055,
     "lng": -77.052198
-   },
-   {
-    "t": "shoreline cleanup at fort washington park",
-    "id": "99908448-FAAD-860C-45179979B9F94C3C",
-    "lat": 38.713577,
-    "lng": -77.033837
-   },
-   {
-    "t": "chicken feeding",
-    "id": "422BACA7-DE5E-B667-3CCF56A95F2A5DD0",
-    "lat": 38.801791,
-    "lng": -77.007987
-   },
-   {
-    "t": "filene center backstage tour",
-    "id": "B17458E3-0754-0A51-D96F6D157D128C85",
-    "lat": 38.936429,
-    "lng": -77.264445
-   },
-   {
-    "t": "filene center backstage tour",
-    "id": "4D2DB162-D861-72E2-814B65960CC48A51",
-    "lat": 38.936429,
-    "lng": -77.264445
-   },
-   {
-    "t": "farm tour",
-    "id": "F48EDE4F-ABB1-FD67-BE3CB5AD5C8DFADF",
-    "lat": 38.801791,
-    "lng": -77.007987
-   },
-   {
-    "t": "fort tour",
-    "id": "CB1E8056-E33F-5F52-D1A7F4FB00C46727",
-    "lat": 38.71259,
-    "lng": -77.03312
-   },
-   {
-    "t": "museum's by candlelight 2026",
-    "id": "673737AB-D800-E5D5-52627C99732140F9",
-    "lat": 39.377221,
-    "lng": -77.395606
-   },
-   {
-    "t": "guided tours of riley's lockhouse",
-    "id": "A8F822A3-F711-FBEE-0E39E595AF2C1F5C",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "sit and stitch with a ranger",
-    "id": "34F79D7E-D158-8BC5-D7CE1565710DC571",
-    "lat": 39.000284,
-    "lng": -77.24814
-   },
-   {
-    "t": "victorian holiday dance",
-    "id": "956EEA9F-C48C-EE26-B3423B0F84D72DC9",
-    "lat": 38.711111,
-    "lng": -77.034701
-   },
-   {
-    "t": "bird walk at great falls park",
-    "id": "25675C61-09EB-8A68-D0D7DE78C187294F",
-    "lat": 38.996876,
-    "lng": -77.254821
-   },
-   {
-    "t": "bird walk - guided program",
-    "id": "E220499E-051A-957C-2D9A76239A385323",
-    "lat": 38.996876,
-    "lng": -77.254821
-   },
-   {
-    "t": "silhouettes and haberdashery: a historical fashion program",
-    "id": "353DA0C9-BB51-BE7C-836429C42E39AFA5",
-    "lat": 39.000284,
-    "lng": -77.24814
-   },
-   {
-    "t": "hike with a ranger",
-    "id": "DB6F0D72-E5D9-C8D1-01DAC324A26AF0F6",
-    "lat": 38.988607,
-    "lng": -76.897134
-   },
-   {
-    "t": "bird walk",
-    "id": "7E35CFE1-C35E-E57E-3FAFAC90050967F9",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "filene center backstage tour",
-    "id": "4D29DBF9-0B95-A88B-323BB23D6BBCC65D",
-    "lat": 38.936429,
-    "lng": -77.264445
-   },
-   {
-    "t": "filene center backstage tour",
-    "id": "B17160C3-FF9E-D723-78DE313166F0FA8C",
-    "lat": 38.936429,
-    "lng": -77.264445
    }
   ]
  }
