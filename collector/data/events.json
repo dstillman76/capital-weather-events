@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T23:30:41.991Z",
+ "generatedAt": "2026-12-13T03:20:28.323Z",
  "window": {
   "start": "2026-12-12",
   "end": "2026-12-20"
@@ -11,7 +11,7 @@
    "kind": "simpleview",
    "status": "ok",
    "sitemapEvents": 296,
-   "opened": 52,
+   "opened": 0,
    "cached": 284,
    "refused": 0,
    "errors": 0,
@@ -25,7 +25,7 @@
    "kind": "simpleview",
    "status": "ok",
    "sitemapEvents": 290,
-   "opened": 52,
+   "opened": 0,
    "cached": 278,
    "refused": 0,
    "errors": 0,
@@ -39,7 +39,7 @@
    "kind": "simpleview",
    "status": "ok",
    "sitemapEvents": 175,
-   "opened": 28,
+   "opened": 0,
    "cached": 164,
    "refused": 0,
    "errors": 0,
@@ -53,7 +53,7 @@
    "kind": "simpleview",
    "status": "ok",
    "sitemapEvents": 48,
-   "opened": 14,
+   "opened": 0,
    "cached": 48,
    "refused": 0,
    "errors": 0,
@@ -66,9 +66,9 @@
    "source": "Visit Howard County",
    "kind": "simpleview",
    "status": "ok",
-   "sitemapEvents": 65,
-   "opened": 2,
-   "cached": 44,
+   "sitemapEvents": 64,
+   "opened": 4,
+   "cached": 43,
    "refused": 0,
    "errors": 0,
    "robotsSkipped": 0,
@@ -81,7 +81,7 @@
    "kind": "simpleview",
    "status": "ok",
    "sitemapEvents": 235,
-   "opened": 75,
+   "opened": 0,
    "cached": 231,
    "refused": 0,
    "errors": 0,
@@ -95,7 +95,7 @@
    "kind": "sitemap+pages",
    "status": "ok",
    "sitemapEvents": 327,
-   "opened": 240,
+   "opened": 7,
    "cached": 325,
    "refused": 0,
    "errors": 0,
@@ -148,7 +148,7 @@
    "kind": "day pages",
    "status": "ok",
    "listings": 55,
-   "opened": 1,
+   "opened": 0,
    "skippedLong": 6,
    "skippedInternal": 0,
    "inWindow": 4,
@@ -166,21 +166,21 @@
   {
    "source": "FindLocal",
    "kind": "api",
-   "status": "ok",
-   "calls": 18,
-   "remaining": 9810,
-   "listings": 1774,
+   "status": "reused",
+   "calls": 0,
+   "remaining": null,
+   "listings": 0,
    "inWindow": 1050,
-   "skipped": 252,
-   "note": "18 call(s) used; 9810 left this month; next refresh in 1 day(s).",
-   "indoorVenue": 472
+   "skipped": 0,
+   "note": "Refreshed 2026-12-12; next refresh in 1 day(s) to stay within the monthly quota.",
+   "keptPrevious": 1050
   },
   {
    "source": "Destination DC",
    "kind": "sitemap",
    "status": "ok",
    "sitemapEvents": 663,
-   "opened": 159,
+   "opened": 59,
    "cached": 659,
    "refused": 0,
    "errors": 0,
@@ -58797,7 +58797,7 @@
   }
  ],
  "screened": {
-  "generatedAt": "2026-12-12T23:31:11.391Z",
+  "generatedAt": "2026-12-13T03:20:50.320Z",
   "note": "",
   "sources": {
    "Dupont Circle BID": {
@@ -58806,7 +58806,7 @@
     "events": 2,
     "outcome": "",
     "error": "",
-    "ms": 1365
+    "ms": 909
    },
    "Capitol Hill BID": {
     "ok": true,
@@ -58814,7 +58814,7 @@
     "events": 3,
     "outcome": "",
     "error": "",
-    "ms": 1118
+    "ms": 848
    },
    "City of Rockville": {
     "ok": true,
@@ -58822,7 +58822,7 @@
     "events": 0,
     "outcome": "",
     "error": "",
-    "ms": 1467
+    "ms": 112
    },
    "Adams Morgan BID": {
     "ok": true,
@@ -58830,7 +58830,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 1029
+    "ms": 684
    },
    "Golden Triangle BID": {
     "ok": true,
@@ -58838,7 +58838,7 @@
     "events": 0,
     "outcome": "The BID lists no calendar; its current program pages give no dated occurrence this week",
     "error": "",
-    "ms": 1664
+    "ms": 811
    },
    "Navy Yard BID": {
     "ok": true,
@@ -58846,7 +58846,7 @@
     "events": 3,
     "outcome": "",
     "error": "",
-    "ms": 755
+    "ms": 510
    },
    "DowntownDC BID": {
     "ok": true,
@@ -58854,7 +58854,7 @@
     "events": 7,
     "outcome": "",
     "error": "",
-    "ms": 1417
+    "ms": 1154
    },
    "Falls Church": {
     "ok": true,
@@ -58888,13 +58888,13 @@
     "error": "",
     "ms": null
    },
-   "Mount Vernon Triangle CID": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
+   "NoMa BID": {
+    "ok": false,
+    "status": "ACCESS FAILED",
     "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 2177
+    "outcome": "",
+    "error": "No explicit market season and weekly schedule",
+    "ms": 659
    },
    "DC HSEMA": {
     "ok": true,
@@ -58904,13 +58904,13 @@
     "error": "",
     "ms": null
    },
-   "Southwest BID": {
+   "Mount Vernon Triangle CID": {
     "ok": true,
-    "status": "COMPLETED — no listings this week",
+    "status": "COMPLETED — none qualified this week",
     "events": 0,
-    "outcome": "Publisher lists no events in the seven-day window",
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 271
+    "ms": 2173
    },
    "Visit Prince William": {
     "ok": true,
@@ -58918,15 +58918,55 @@
     "events": 8,
     "outcome": "",
     "error": "",
-    "ms": 1068
+    "ms": 610
    },
-   "NoMa BID": {
-    "ok": false,
-    "status": "ACCESS FAILED",
+   "Southwest BID": {
+    "ok": true,
+    "status": "COMPLETED — no listings this week",
     "events": 0,
+    "outcome": "Publisher lists no events in the seven-day window",
+    "error": "",
+    "ms": 221
+   },
+   "Visit Alexandria": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 10,
     "outcome": "",
-    "error": "No explicit market season and weekly schedule",
-    "ms": 463
+    "error": "",
+    "ms": 733
+   },
+   "The Wharf": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
+    "error": "",
+    "ms": 816
+   },
+   "NPS Rock Creek Park": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 17,
+    "outcome": "",
+    "error": "",
+    "ms": 772
+   },
+   "NPS National Mall": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 27,
+    "outcome": "",
+    "error": "",
+    "ms": 652
+   },
+   "City of Takoma Park": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
+    "error": "",
+    "ms": 681
    },
    "Ticketmaster": {
     "ok": true,
@@ -58936,53 +58976,13 @@
     "error": "",
     "ms": null
    },
-   "The Wharf": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 752
-   },
-   "Visit Alexandria": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 10,
-    "outcome": "",
-    "error": "",
-    "ms": 691
-   },
-   "City of Takoma Park": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 682
-   },
-   "NPS Rock Creek Park": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 17,
-    "outcome": "",
-    "error": "",
-    "ms": 339
-   },
-   "NPS National Mall": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 27,
-    "outcome": "",
-    "error": "",
-    "ms": 471
-   },
    "City of Greenbelt": {
     "ok": true,
     "status": "COMPLETED — none qualified this week",
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 446
+    "ms": 474
    },
    "M-NCPPC Prince George’s Parks": {
     "ok": true,
@@ -58990,7 +58990,7 @@
     "events": 0,
     "outcome": "",
     "error": "",
-    "ms": 5010
+    "ms": 335
    },
    "National Arboretum (FONA)": {
     "ok": true,
@@ -58998,15 +58998,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 782
-   },
-   "Bethesda Urban Partnership": {
-    "ok": true,
-    "status": "COMPLETED — none qualified this week",
-    "events": 0,
-    "outcome": "",
-    "error": "",
-    "ms": 14494
+    "ms": 1491
    },
    "City of Bowie": {
     "ok": true,
@@ -59014,7 +59006,15 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 570
+    "ms": 578
+   },
+   "Bethesda Urban Partnership": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "",
+    "error": "",
+    "ms": 9425
    },
    "City of Hyattsville": {
     "ok": true,
@@ -59022,7 +59022,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 687
+    "ms": 438
    },
    "Downtown Columbia": {
     "ok": true,
@@ -59030,7 +59030,7 @@
     "events": 0,
     "outcome": "Publisher lists no events in the seven-day window",
     "error": "",
-    "ms": 81
+    "ms": 134
    },
    "Visit Calvert": {
     "ok": true,
@@ -59038,31 +59038,7 @@
     "events": 2,
     "outcome": "",
     "error": "",
-    "ms": 584
-   },
-   "Visit St. Mary’s": {
-    "ok": true,
-    "status": "ZERO — coverage incomplete",
-    "events": 0,
-    "outcome": "",
-    "error": "",
-    "ms": 446
-   },
-   "Town of Vienna": {
-    "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 1,
-    "outcome": "",
-    "error": "",
-    "ms": 1087
-   },
-   "Town of Occoquan": {
-    "ok": true,
-    "status": "COMPLETED — no listings this week",
-    "events": 0,
-    "outcome": "Publisher lists no events in the seven-day window",
-    "error": "",
-    "ms": 51
+    "ms": 542
    },
    "NPS DC-area parks": {
     "ok": true,
@@ -59070,31 +59046,23 @@
     "events": 18,
     "outcome": "",
     "error": "",
-    "ms": 345
+    "ms": 411
    },
-   "Town of Warrenton": {
+   "Visit St. Mary’s": {
     "ok": true,
-    "status": "COMPLETED — none qualified this week",
+    "status": "ZERO — coverage incomplete",
     "events": 0,
-    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
-    "error": "",
-    "ms": 340
-   },
-   "Visit Stafford": {
-    "ok": true,
-    "status": "COMPLETED — no listings this week",
-    "events": 0,
-    "outcome": "Publisher no longer runs an event calendar here (its calendar pages and API return 404)",
-    "error": "",
-    "ms": 593
-   },
-   "Visit Fredericksburg": {
-    "ok": true,
-    "status": "EVENTS FOUND — coverage incomplete",
-    "events": 5,
     "outcome": "",
     "error": "",
-    "ms": 9185
+    "ms": 496
+   },
+   "Town of Vienna": {
+    "ok": true,
+    "status": "EVENTS FOUND",
+    "events": 1,
+    "outcome": "",
+    "error": "",
+    "ms": 898
    },
    "Georgetown BID": {
     "ok": true,
@@ -59102,7 +59070,39 @@
     "events": 0,
     "outcome": "",
     "error": "",
-    "ms": 2647
+    "ms": 2369
+   },
+   "Town of Occoquan": {
+    "ok": true,
+    "status": "COMPLETED — no listings this week",
+    "events": 0,
+    "outcome": "Publisher lists no events in the seven-day window",
+    "error": "",
+    "ms": 55
+   },
+   "Town of Warrenton": {
+    "ok": true,
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
+    "error": "",
+    "ms": 362
+   },
+   "Visit Stafford": {
+    "ok": true,
+    "status": "COMPLETED — no listings this week",
+    "events": 0,
+    "outcome": "Publisher no longer runs an event calendar here (its calendar pages and API return 404)",
+    "error": "",
+    "ms": 652
+   },
+   "Visit Fredericksburg": {
+    "ok": true,
+    "status": "EVENTS FOUND — coverage incomplete",
+    "events": 5,
+    "outcome": "",
+    "error": "",
+    "ms": 7628
    },
    "NOVA Parks": {
     "ok": true,
@@ -59110,7 +59110,7 @@
     "events": 6,
     "outcome": "",
     "error": "",
-    "ms": 825
+    "ms": 51
    },
    "Fairfax County Park Authority": {
     "ok": true,
@@ -59118,15 +59118,15 @@
     "events": 4,
     "outcome": "",
     "error": "",
-    "ms": 13757
+    "ms": 3943
    },
    "City of Annapolis": {
     "ok": true,
-    "status": "EVENTS FOUND",
-    "events": 1,
-    "outcome": "",
+    "status": "COMPLETED — none qualified this week",
+    "events": 0,
+    "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 498
+    "ms": 585
    },
    "City of College Park": {
     "ok": true,
@@ -59134,15 +59134,15 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 544
+    "ms": 523
    },
    "City of Frederick": {
     "ok": true,
     "status": "EVENTS FOUND",
-    "events": 2,
+    "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 1217
+    "ms": 783
    },
    "City of Laurel": {
     "ok": true,
@@ -59150,7 +59150,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 532
+    "ms": 310
    },
    "Town of Purcellville": {
     "ok": true,
@@ -59158,7 +59158,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 386
+    "ms": 402
    },
    "National Landing BID": {
     "ok": true,
@@ -59166,7 +59166,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 8268
+    "ms": 7369
    },
    "City of Fairfax": {
     "ok": true,
@@ -59174,7 +59174,7 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 2437
+    "ms": 2385
    },
    "Mosaic District": {
     "ok": true,
@@ -59182,7 +59182,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 1367
+    "ms": 664
    },
    "Union Market District": {
     "ok": true,
@@ -59190,7 +59190,7 @@
     "events": 0,
     "outcome": "Listings in the window, but none passed the date, location and outdoor checks",
     "error": "",
-    "ms": 1475
+    "ms": 1629
    },
    "The Boro Tysons": {
     "ok": false,
@@ -59198,7 +59198,7 @@
     "events": 0,
     "outcome": "Publisher refuses requests from other websites and from the CORS proxy (HTTP 403). Not bypassed.",
     "error": "HTTP 403 (publisher refused)",
-    "ms": 71
+    "ms": 85
    },
    "One Loudoun": {
     "ok": true,
@@ -59206,7 +59206,7 @@
     "events": 0,
     "outcome": "Publisher lists no events in the seven-day window",
     "error": "",
-    "ms": 922
+    "ms": 49
    },
    "George Washington’s Mount Vernon": {
     "ok": true,
@@ -59214,10 +59214,10 @@
     "events": 1,
     "outcome": "",
     "error": "",
-    "ms": 4148
+    "ms": 841
    }
   },
-  "count": 125,
+  "count": 123,
   "events": [
    {
     "title": "Falls Church Farmers Market",
@@ -59887,31 +59887,6 @@
     "category": "music"
    },
    {
-    "source": "City of Frederick",
-    "city": "Frederick",
-    "county": "Frederick County",
-    "state": "MD",
-    "categories": "",
-    "venue": "6040 New Design Road, Frederick, MD 21701",
-    "address": "6040 New Design Road, Frederick, MD 21701",
-    "description": "Now in its 17th year, this annual holiday light spectacular welcomes visitors to walk down festive pathways and explore immersive displays throughout the Zoo. Marvel at glowing lantern animals in their dazzling habitats, watch live nightly musical performances, take a ride on the train or the Conservation Carousel, sample sweet and savory seasonal treats, and check gifts off your holiday shopping lists at our Asia Trail, Panda Plaza and Great Cats stores. Trip includes admission and round trip transportation.",
-    "time": "17:00",
-    "endTime": "20:30",
-    "lat": 39.3993273,
-    "lng": -77.4166527,
-    "title": "Smithsonian's National Zoo: Zoo Lights",
-    "url": "https://www.cityoffrederickmd.gov/Calendar.aspx?EID=22838",
-    "activityLocation": "6040 New Design Road, Frederick, MD 21701",
-    "dateEvidence": "Official CivicPlus calendar feed",
-    "outdoorEvidence": "Publisher describes the actual route or outdoor terrain",
-    "outdoorEvidenceURL": "https://www.cityoffrederickmd.gov/Calendar.aspx?EID=22838",
-    "date": "2026-12-12",
-    "id": "City of Frederick|https://www.cityoffrederickmd.gov/Calendar.aspx?EID=22838|2026-12-12",
-    "confidence": "Official CivicPlus calendar feed",
-    "category": "other",
-    "geocoded": "OpenStreetMap Nominatim"
-   },
-   {
     "source": "NPS National Mall",
     "city": "Washington",
     "county": "District of Columbia",
@@ -59937,30 +59912,6 @@
     "id": "NPS National Mall|https://www.nps.gov/planyourvisit/event-details.htm?id=210B48F0-9F51-FC75-4436E2F198520714|2026-12-12|17:00|meet at the base of the stairs to the chamber where the statue of jefferson is located.",
     "confidence": "NPS explicit occurrence and time slot",
     "category": "nature"
-   },
-   {
-    "source": "City of Annapolis",
-    "city": "Annapolis",
-    "county": "Anne Arundel County",
-    "state": "MD",
-    "categories": "",
-    "venue": "Annapolis, MD 21401",
-    "address": "Annapolis, MD 21401",
-    "description": "",
-    "time": "18:00",
-    "endTime": "20:00",
-    "lat": null,
-    "lng": null,
-    "title": "Eastport Yacht Club Lights Parade",
-    "url": "https://www.annapolis.gov/Calendar.aspx?EID=11200",
-    "activityLocation": "Annapolis, MD 21401",
-    "dateEvidence": "Official CivicPlus calendar feed",
-    "outdoorEvidence": "The scheduled activity is inherently outdoors",
-    "outdoorEvidenceURL": "https://www.annapolis.gov/Calendar.aspx?EID=11200",
-    "date": "2026-12-12",
-    "id": "City of Annapolis|https://www.annapolis.gov/Calendar.aspx?EID=11200|2026-12-12",
-    "confidence": "Official CivicPlus calendar feed",
-    "category": "festival"
    },
    {
     "source": "Town of Purcellville",
@@ -62419,6 +62370,90 @@
   ],
   "npsIndex": [
    {
+    "t": "world war ii memorial",
+    "id": "20BC795E-F31D-23BE-8ECD667441CCC6A3",
+    "lat": 38.888553,
+    "lng": -77.040542
+   },
+   {
+    "t": "korean war veterans memorial",
+    "id": "20C8A006-9D75-B08D-B9660EEE010654DD",
+    "lat": 38.888361,
+    "lng": -77.049099
+   },
+   {
+    "t": "vietnam veterans memorial",
+    "id": "20D2D49A-C6EB-C60B-3FDF9FF5498CAABC",
+    "lat": 38.888361,
+    "lng": -77.049099
+   },
+   {
+    "t": "lincoln memorial",
+    "id": "20E95621-C801-29EC-8D514DA27A4B20BD",
+    "lat": 38.889271,
+    "lng": -77.049732
+   },
+   {
+    "t": "martin luther king, jr memorial",
+    "id": "20F3964D-C2EB-D551-D4D9F8FDB79A2B6B",
+    "lat": 38.886465,
+    "lng": -77.044619
+   },
+   {
+    "t": "franklin delano roosevelt memorial",
+    "id": "F8807F67-EC7B-B3EA-4B71DD2E28D0B134",
+    "lat": 38.883884,
+    "lng": -77.044233
+   },
+   {
+    "t": "thomas jefferson memorial",
+    "id": "210B48F0-9F51-FC75-4436E2F198520714",
+    "lat": 38.881855,
+    "lng": -77.036562
+   },
+   {
+    "t": "cork, cover stories and covert war: fdr's hidden tree front",
+    "id": "F85B846E-086C-A8FB-2B701E0E14CF1522",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "ella baker: activist and sloganeer for human rights",
+    "id": "F9DEA247-0D27-8550-7D23780E0DB42CF9",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "beyond \"in the room where it happened\"",
+    "id": "54CB0689-0E89-36CE-A377AC5BB2B2010C",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "mum bett \"the courage to claim freedom\"",
+    "id": "FC20232E-E027-2627-37C0B5CE40F7BBEC",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "remembering the uss philadelphia and her historians",
+    "id": "F8FE68F6-A8A3-84BE-DC27A24920AEAB2E",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "fdr, science, and the us navy exploring expedition of 1838",
+    "id": "F97F9DA8-AC4C-417A-80C28785BA9F6215",
+    "lat": null,
+    "lng": null
+   },
+   {
+    "t": "ella baker: activist and sloganeer for human rights",
+    "id": "F9E18961-B297-CD26-65A22D96E2FC843A",
+    "lat": null,
+    "lng": null
+   },
+   {
     "t": "stories in stone: monuments at battleground national cemetery",
     "id": "A7115921-B645-232C-5FDF613CC8CA5248",
     "lat": 38.970754,
@@ -62555,90 +62590,6 @@
     "id": "6458AA04-F457-10C9-B29437DE285E0625",
     "lat": 38.94055,
     "lng": -77.052198
-   },
-   {
-    "t": "world war ii memorial",
-    "id": "20BC795E-F31D-23BE-8ECD667441CCC6A3",
-    "lat": 38.888553,
-    "lng": -77.040542
-   },
-   {
-    "t": "korean war veterans memorial",
-    "id": "20C8A006-9D75-B08D-B9660EEE010654DD",
-    "lat": 38.888361,
-    "lng": -77.049099
-   },
-   {
-    "t": "vietnam veterans memorial",
-    "id": "20D2D49A-C6EB-C60B-3FDF9FF5498CAABC",
-    "lat": 38.888361,
-    "lng": -77.049099
-   },
-   {
-    "t": "lincoln memorial",
-    "id": "20E95621-C801-29EC-8D514DA27A4B20BD",
-    "lat": 38.889271,
-    "lng": -77.049732
-   },
-   {
-    "t": "martin luther king, jr memorial",
-    "id": "20F3964D-C2EB-D551-D4D9F8FDB79A2B6B",
-    "lat": 38.886465,
-    "lng": -77.044619
-   },
-   {
-    "t": "franklin delano roosevelt memorial",
-    "id": "F8807F67-EC7B-B3EA-4B71DD2E28D0B134",
-    "lat": 38.883884,
-    "lng": -77.044233
-   },
-   {
-    "t": "thomas jefferson memorial",
-    "id": "210B48F0-9F51-FC75-4436E2F198520714",
-    "lat": 38.881855,
-    "lng": -77.036562
-   },
-   {
-    "t": "cork, cover stories and covert war: fdr's hidden tree front",
-    "id": "F85B846E-086C-A8FB-2B701E0E14CF1522",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "ella baker: activist and sloganeer for human rights",
-    "id": "F9DEA247-0D27-8550-7D23780E0DB42CF9",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "beyond \"in the room where it happened\"",
-    "id": "54CB0689-0E89-36CE-A377AC5BB2B2010C",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "mum bett \"the courage to claim freedom\"",
-    "id": "FC20232E-E027-2627-37C0B5CE40F7BBEC",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "remembering the uss philadelphia and her historians",
-    "id": "F8FE68F6-A8A3-84BE-DC27A24920AEAB2E",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "fdr, science, and the us navy exploring expedition of 1838",
-    "id": "F97F9DA8-AC4C-417A-80C28785BA9F6215",
-    "lat": null,
-    "lng": null
-   },
-   {
-    "t": "ella baker: activist and sloganeer for human rights",
-    "id": "F9E18961-B297-CD26-65A22D96E2FC843A",
-    "lat": null,
-    "lng": null
    },
    {
     "t": "shoreline cleanup at fort washington park",
